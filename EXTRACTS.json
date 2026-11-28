@@ -1,0 +1,348 @@
+{
+  "description": "Selected existing output fields. Array indices start at zero. Each source record is identified by its SHA-256.",
+  "records": [
+    {
+      "record": "A/checks/out/c2_p18.json",
+      "sha256": "1ccd477963369cb00e24660b934c18131e8b72e31a1209ec2f59ce43426d0f1c",
+      "fields": {
+        "n_rows": 105,
+        "n_ok": {
+          "E": 103,
+          "DA": 105,
+          "sE": 105,
+          "sDA": 105
+        },
+        "max_abs": {
+          "dE": 0.0016080569579615123,
+          "dDA": 0.0006826595428352233
+        }
+      }
+    },
+    {
+      "record": "A/checks/out/c3_arith.json",
+      "sha256": "ec8d343fa0c6f1b6dc27150acff0558abfec3dd551df1e8139a87745ba20dc07",
+      "fields": {
+        "n_not_reproducible_E": 0,
+        "n_not_reproducible_DA": 0,
+        "n_sE_in_range": 80
+      }
+    },
+    {
+      "record": "A/checks/out/c4_recon.json",
+      "sha256": "bb9c28f6683754be0ab0973bf0653add318761f6e04b5b7e3ce6163914dc5ef5",
+      "fields": {
+        "C4_score": {
+          "primary_headline": false,
+          "variants_passing": [],
+          "outcome": "not reproduced under A reading (unknown severity)"
+        },
+        "main/tension": {
+          "z1": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 0.12595790303424043,
+            "Tp_DA": 1.1539368822039373,
+            "Tj_E": 0.10390155066557019,
+            "Tj_DA": 2.943745428553859,
+            "E_P18": 1.213896936759098,
+            "sE_P18": 0.007290277046095832,
+            "DA_P18": 0.24027335440599853,
+            "sDA_P18": 0.0034547639931567374,
+            "centre_E_rule_minus_joint": -0.0001594089634082696,
+            "width_E_rule_over_joint": 0.8846089605638817,
+            "centre_DA_rule_minus_joint": -5.9806374291121456e-05,
+            "width_DA_rule_over_joint": 1.1497024668115192
+          },
+          "z2": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 0.7762734042966016,
+            "Tp_DA": 0.9476312041654252,
+            "Tj_E": 0.2961759082619884,
+            "Tj_DA": 2.6770655301687807,
+            "E_P18": 1.2591911844239276,
+            "sE_P18": 0.010012676510811593,
+            "DA_P18": 0.26489329861888133,
+            "sDA_P18": 0.004201955716675491,
+            "centre_E_rule_minus_joint": 0.006861775543797188,
+            "width_E_rule_over_joint": 0.7623560213442845,
+            "centre_DA_rule_minus_joint": -0.0009650313775885211,
+            "width_DA_rule_over_joint": 0.9499774727871869
+          },
+          "z3": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 1.0533862064292976,
+            "Tp_DA": 0.8436904261915835,
+            "Tj_E": 0.6742923193579715,
+            "Tj_DA": 2.388787151990412,
+            "E_P18": 1.3348002467557458,
+            "sE_P18": 0.01658681972569079,
+            "DA_P18": 0.29708794897110385,
+            "sDA_P18": 0.005603240232766298,
+            "centre_E_rule_minus_joint": -0.0013610062062521244,
+            "width_E_rule_over_joint": 0.7195000529104506,
+            "centre_DA_rule_minus_joint": 4.338683933508003e-05,
+            "width_DA_rule_over_joint": 0.9188643884913423
+          },
+          "z4": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 1.0493384665436272,
+            "Tp_DA": 1.225297087512218,
+            "Tj_E": 0.91011936158417,
+            "Tj_DA": 2.44565305021349,
+            "E_P18": 1.3606555083919172,
+            "sE_P18": 0.013779807366735322,
+            "DA_P18": 0.30613014512260245,
+            "sDA_P18": 0.0039938167580910395,
+            "centre_E_rule_minus_joint": -0.0021802899323879465,
+            "width_E_rule_over_joint": 0.9574085405745205,
+            "centre_DA_rule_minus_joint": 6.31826897672938e-05,
+            "width_DA_rule_over_joint": 1.216393168346977
+          },
+          "z5": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 2.2385367258259725,
+            "Tp_DA": 2.3667252608407803,
+            "Tj_E": 2.0500634185665865,
+            "Tj_DA": 3.0464960006334922,
+            "E_P18": 1.565773408529044,
+            "sE_P18": 0.01957112910789978,
+            "DA_P18": 0.3551692872253701,
+            "sDA_P18": 0.003015397685701569,
+            "centre_E_rule_minus_joint": -0.0007020054054573954,
+            "width_E_rule_over_joint": 0.9091600981324509,
+            "centre_DA_rule_minus_joint": 2.707734320300803e-05,
+            "width_DA_rule_over_joint": 0.7529961704702599
+          },
+          "z6": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 0.07763275404007101,
+            "Tp_DA": 3.637814687637686,
+            "Tj_E": 0.104656037523262,
+            "Tj_DA": 2.1631545244627266,
+            "E_P18": 2.0653491608323593,
+            "sE_P18": 0.03374144933777345,
+            "DA_P18": 0.3974664858247165,
+            "sDA_P18": 0.0021383787508924665,
+            "centre_E_rule_minus_joint": -0.00036367735573561433,
+            "width_E_rule_over_joint": 1.6736875466771541,
+            "centre_DA_rule_minus_joint": -7.807663795766917e-06,
+            "width_DA_rule_over_joint": 0.29570385843008556
+          },
+          "z7": {
+            "valid": true,
+            "rule_valid": true,
+            "frac_valid_draws": 1.0,
+            "n_ok": 2000,
+            "reasons": [],
+            "Tp_E": 0.6188696280745722,
+            "Tp_DA": 3.53603792670392,
+            "Tj_E": 0.4835911304101083,
+            "Tj_DA": 1.780311033939011,
+            "E_P18": 2.492532482452791,
+            "sE_P18": 0.058238213039848497,
+            "DA_P18": 0.4033042896985743,
+            "sDA_P18": 0.002212780542240128,
+            "centre_E_rule_minus_joint": 0.0002508726906818026,
+            "width_E_rule_over_joint": 0.0020568092985889528,
+            "centre_DA_rule_minus_joint": -7.342168167145946e-05,
+            "width_DA_rule_over_joint": 0.002056702533425696
+          }
+        }
+      }
+    },
+    {
+      "record": "B/table-audit.json",
+      "sha256": "ecdd39bf7ebac92c2c49c99fe30d87242dbf9831dc317fcd93e3f7f20a3b11f0",
+      "fields": [
+        {
+          "row": "gp/M92/z1",
+          "se": 0.005,
+          "se_allowed": [
+            0.005594858757946565,
+            0.010659774696739609
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "gp/M92/z3",
+          "se": 0.003,
+          "se_allowed": [
+            0.0038384115333275387,
+            0.008023253271926524
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "gp/RBF/z1",
+          "se": 0.005,
+          "se_allowed": [
+            0.005594858757946565,
+            0.010659774696739609
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "gp/RBF/z3",
+          "se": 0.003,
+          "se_allowed": [
+            0.0038384115333275387,
+            0.008023253271926524
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "gp/RQD/z1",
+          "se": 0.005,
+          "se_allowed": [
+            0.005594858757946565,
+            0.010659774696739609
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "gp/RQD/z3",
+          "se": 0.003,
+          "se_allowed": [
+            0.0038384115333275387,
+            0.008023253271926524
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "spline5/zero/z3",
+          "se": 0.004,
+          "se_allowed": [
+            0.004741349957155216,
+            0.008562074029908948
+          ],
+          "se_round_compatible": false
+        },
+        {
+          "row": "des5_shift/main/z6",
+          "se": 0.049,
+          "se_allowed": [
+            0.06330046625399342,
+            0.0668773864882712
+          ],
+          "se_round_compatible": false
+        }
+      ]
+    },
+    {
+      "record": "B/table-summary.json",
+      "sha256": "09bd560c9c397d8dc60b8b5b7f370eb239df7388c80e10f49f691925dffaa486",
+      "fields": {
+        "total_rows": 105,
+        "a_T_incompatible": [],
+        "e_T_incompatible": [],
+        "first_three_E_table_significances": {
+          "gp": [
+            5.35,
+            5.62,
+            5.22,
+            5.45,
+            5.73,
+            5.36,
+            5.27,
+            5.55,
+            5.29,
+            5.35,
+            5.63,
+            5.36
+          ],
+          "spline3": [
+            4.01,
+            3.83,
+            3.21,
+            4.11,
+            3.91,
+            3.24
+          ],
+          "spline4": [
+            4.52,
+            4.77,
+            4.34,
+            4.6,
+            4.82,
+            4.46
+          ],
+          "spline5": [
+            4.23,
+            4.54,
+            4.35,
+            4.22,
+            4.48,
+            4.31
+          ],
+          "desi_lrg": [
+            3.88,
+            3.8,
+            3.1,
+            4.44,
+            4.64,
+            4.24,
+            3.97,
+            3.89,
+            3.21
+          ],
+          "des5_shift": [
+            3.53,
+            3.55,
+            3.22
+          ],
+          "char_desi": [
+            2.24,
+            3.01,
+            3.58
+          ]
+        }
+      }
+    },
+    {
+      "record": "B/posterior-zero-full.json",
+      "sha256": "0c565a9772967014554e0bdd5ec63f9fbe424861e09e69d8535a83152ef4fc9d",
+      "fields": {
+        "roots/0/band_T": 0.0775980431906507,
+        "roots/1/band_T": 0.846590009387082,
+        "roots/2/band_T": 1.0293539729282997
+      }
+    },
+    {
+      "record": "B/control-zero-full.json",
+      "sha256": "493e18b45a44fa4914d55e138cd75222d6c571755757e511c45abb7c400b9e46",
+      "fields": {
+        "K2/passed": false
+      }
+    },
+    {
+      "record": "B/control-residual-full.json",
+      "sha256": "9a595b457687662ca5cdd5af974400c3fb40941c1a6659f27be9271e0c57ea29",
+      "fields": {
+        "K2/passed": true
+      }
+    }
+  ]
+}
