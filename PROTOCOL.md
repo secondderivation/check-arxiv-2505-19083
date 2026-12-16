@@ -1,10 +1,17 @@
-# Registered controls · 2505.19083v2
+# Original check and offline replay
 
-Excerpt from the original prospective protocol. Full source SHA-256 `bf28d0c4421982473bde9e8c0c88980d36dcac6a2f096f799b8f3df435d98317`. The observed outcomes and subsequent qualifications are in [Evidence](EVIDENCE.md).
+2505.19083v2 · 16 December 2026
 
-## 2. Controls (run first)
+The original plans below predate their respective checks. The short verification in this package was prepared later. Check 105 error intervals and substitute eight individual correlation examples. The replay does not fit the data. Run python3 reproduce.py from the extracted directory with assertions enabled.
 
-- **K1 LCDM roots.** For Omega_m = 0.3153 all seven conditions have a root in [0.3, 1.7] and 1/[D_A f_i] equals E at each root to 1e-5 relative.
-- **K2 spline bias.** Noise-free Planck LCDM data (DESI DR2 points and DES-SN5YR redshifts) through the main reconstruction: chi^2 < 1e-3, |z_i - z_i^true| < 1e-3 and |E(z_i) - E^true| < 1e-3 for all i. A failure is reported with the bias, and C4-C6 are read against it.
-- **K3 root finder and band rule.** A linear test function has its root to 1e-9; identical draws give sigma_z = 0 and the LCDM roots to 1e-3.
-- **K4 distances.** The tabulated D_M equals the quad integral to 1e-7 at six redshifts.
+## Initial plan
+
+C3, local transcription and numerical consistency. Informed coordinator. Reparse all 105 rows in Tables I–VI from ms.tex lines 316–589, pairing each distance with its own redshift as required by the derivative conditions and the text around Eq. 20. For roots 2 and 5 flag the printed z1 subscripts separately. Reject a row only if its closed rounding interval is disjoint by >1e−10 from an enclosing interval for the displayed independent-error rule. Fixed ±0.0005 only after verifying all six inputs print three decimals. Use positive monotonic endpoints (f'/f² decreases for positive z here). Check the root 7 identity and all centres. Then impose printed E as an extra constraint using 512 z cells and enclosing intervals in A. Distinguish extra conditional failures. Test whether a missing correlation could reconcile each robust mismatch via an explicit witness inside all cells or the triangle bound. No significance inference. Expect eight direct exceptions. One execution.
+
+Source SHA-256 743340a314b5e02bb437b9209d3c31c960f57acfa538cb9c1c181d82800f314e
+
+## Follow-up plan
+
+Correction to coverage, consent for deeper checks within original hour. Main Tables I–VI contain 98 entries. The old run preserved them before failing its total check. Add only the omitted seven DESI-only rows in the appendix (TeX 772–790). Validate all 105 root IDs and independently substitute every stored correlation witness, checking all printed cells and positive semidefinite correlation at 1e-10. No rerun of main scan. Original conventions and inputs. Limit 3500 s.
+
+Source SHA-256 afba2153f5bc6afa4f9060afc030ec3caa547a381119a6efd176678b012dcab8

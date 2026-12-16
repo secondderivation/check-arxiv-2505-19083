@@ -1,16 +1,15 @@
-# Evidence · 2505.19083v2
+# Eight uncertainties outside the rounding range
 
-The printed tension arithmetic is compatible with rounding in all 105 rows. Eight expansion-rate uncertainties disagree with the displayed propagation formula. The eight rows exclude the headline case. Both primary reconstructions fail a noiseless control and use a different estimator. The reported 4–5σ significance remains unresolved.
+Technical finding — not externally confirmed. No author response is recorded for this addendum.
 
-For one shifted-supernova entry the printed 0.049 lies outside the saved rounding interval 0.06330–0.06688. Mock alerts used different rules (12/100 and 9/100) and cannot be pooled.
+[2505.19083v2](https://arxiv.org/pdf/2505.19083v2) · Equation (20), Tables I–VI and the DESI-only appendix · [Original review](https://github.com/secondderivation/check-arxiv-2505-19083/blob/5088f4fefd0f84be090c16d7afebbd91fceac9dc/REPORT.md)
 
-**C2 · Planck 2018 predictions**  
-105 of 105 D_A and 103 of 105 E values reproduce in A and B; the two z7 exceptions fall within tolerance once radiation is included
+Write A for dimensionless angular diameter distance. For E = 1/(Af), equation (20) combines σA/(A²f) and σz f′/(Af²) in quadrature. The seven functions in reproduce.py use each root’s own redshift. For positive z the multipliers are nonincreasing here. Opposite endpoints therefore enclose the possible errors over the full ±0.0005 rounding box. On p. 17 a shifted-supernova entry at root 6 prints 0.049, below even 0.06330. No exception uses root 2 or 5, where the subscripts are ambiguous.
 
-**C3 · Tension tables; ms.tex l. 535 and 586**  
-Both tension columns pass their rounding tests in all 105 rows; eight σ_E entries are incompatible with the displayed formula, e.g. the shifted-supernova sixth root prints 0.049 against the formula range [0.06330047, 0.06687739] (S1)
+Rows identify source lines and root numbers in the v2 TeX. Columns z through sE are printed inputs and results. Later columns are derived. The first scan retained 98 entries before its count check failed. A separate check added the seven appendix entries. Some inputs repeat. Overlap alone cannot prove consistency. Both derivatives are negative, so a negative correlation can reduce the error. The witnesses fit the printed bins individually. They establish neither measured correlations nor a common covariance model.
 
-**C4 · ms.tex l. 439–441, 4–5σ at z1–z3**  
-Not reproduced by either fixed-knot reconstruction (A 0.13/0.78/1.05, B 0.078/0.847/1.029 against 4.52/4.77/4.34), but both fail control K2 and neither implements the authors' estimator
+Correlations could explain individual discrepancies. The authors’ estimator is unknown. The headline row is outside this set. Our two primary fixed-knot reconstructions failed a noiseless control. A variant passed with a different estimator. The reported 4–5σ significance remains unresolved, independently of this table check.
 
-[Saved numerical evidence](EXTRACTS.json) · [Implementation excerpts](METHODS.md) · [Recorded effort](PROVENANCE.json)
+## Offline check
+
+Check 105 error intervals and substitute eight individual correlation examples. The replay does not fit the data. The script and derived tables, where included, are Second Derivation verification material. No paper, author software or underlying survey data are bundled.
